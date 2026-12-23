@@ -1,0 +1,14 @@
+{
+  "name": "research-studio",
+  "displayName": "Research & Document Studio",
+  "version": "1.0.0",
+  "description": "Two-phase agentic research and document authoring plugin providing specialist agents for exhaustive web crawling, multimodal PDF ingestion, lossless API specification parsing, citation-grounded research synthesis, and interactive Phase 2 document authoring.",
+  "keywords": [
+    "research",
+    "web-crawling",
+    "pdf",
+    "api-docs",
+    "synthesis",
+    "document-authoring"
+  ]
+}

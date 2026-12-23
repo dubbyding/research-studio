@@ -1,0 +1,24 @@
+# User research workspaces (keep canonical _template only)
+research/*
+!research/_template/
+
+# Phase 2 generated deliverables & user documents (keep directory placeholder)
+documents/*
+!documents/.gitkeep
+
+# Local inbox drops (keep directory placeholder)
+inbox/*
+!inbox/.gitkeep
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
